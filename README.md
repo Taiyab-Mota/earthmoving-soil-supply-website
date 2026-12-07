@@ -5,7 +5,7 @@ A responsive business website for earthmoving, soil excavation, soil supply, loa
 ## Project Link
 
 - **GitHub repository:** [Earthmoving & Soil Supply Services](https://github.com/Taiyab-Mota/earthmoving-soil-supply-website)
-- **Live website:** Not deployed yet. Follow the [local setup](#local-setup) steps to run it on your computer.
+- **Open the website locally:** [http://127.0.0.1:5173/](http://127.0.0.1:5173/) (works on this computer while the development server is running; see [local setup](#local-setup) to start it).
 
 ## Features
 
