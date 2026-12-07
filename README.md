@@ -2,6 +2,11 @@
 
 A responsive business website for earthmoving, soil excavation, soil supply, loading, transportation, land filling, and related site-preparation services.
 
+## Project Link
+
+- **GitHub repository:** [Earthmoving & Soil Supply Services](https://github.com/Taiyab-Mota/earthmoving-soil-supply-website)
+- **Live website:** Not deployed yet. Follow the [local setup](#local-setup) steps to run it on your computer.
+
 ## Features
 
 - Responsive public website
@@ -184,15 +189,12 @@ Set the Vite environment variables on the hosting provider using the same names 
 
 ## GitHub
 
-Create a new repository on GitHub, then run these commands from the project folder:
+The project is already hosted in the [Earthmoving & Soil Supply Services GitHub repository](https://github.com/Taiyab-Mota/earthmoving-soil-supply-website). From the project folder, push future changes with:
 
 ```powershell
-git init
 git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-git push -u origin main
+git commit -m "Describe your changes"
+git push origin main
 ```
 
 Before pushing, confirm that `frontend/.env` is not included and that no Supabase secrets or service-role keys are present in source files.
